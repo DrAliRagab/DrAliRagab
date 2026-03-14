@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![StandWithPalestine](https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/StandWithPalestine.svg)](https://github.com/Safouene1/support-palestine-banner/blob/master/Markdown-pages/Support.md)
+
 [![GitHub Streak](https://streak-stats.demolab.com?user=DrAliRagab&theme=dark)](https://git.io/streak-stats)
 
 <!--
